@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:syedaatiqakanwal@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HERE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/https://linkedin.com/in/syeda-atiqa-kanwal-838490390"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=syedaatiqakanwal-sak&style=for-the-badge&color=blueviolet" alt="Profile views"/>
 </p>
 
@@ -14,9 +14,9 @@
 
 I'm an **AI Engineer from Pakistan** with 2+ years of experience building end-to-end machine learning systems, intelligent automation pipelines, and full-stack AI applications.
 
-- 🏅 **University Gold Medallist** — CGPA 3.90/4.0, Top 15%, University of Haripur
+- 🏅 **University Gold Medallist** CGPA 3.90/4.0, Top 15%, University of Haripur
 - 🎓 Certified by **Stanford**, **DeepLearning.AI**, **IBM**, and **University of Michigan**
-- 💼 Currently: **Project Manager, AI Development** at Whoopit Digital — driving 40% reduction in manual processing via ML automation
+- 💼 Currently: **Project Manager, AI Development** at Whoopit Digital driving 40% reduction in manual processing via ML automation
 - 🔬 Final Year Project: **Deep Learning model for Colon Cancer Detection** using CNN + data augmentation
 - 🤝 HEC Ehsaas Scholar (2021–2025)
 
