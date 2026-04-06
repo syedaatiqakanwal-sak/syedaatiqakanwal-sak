@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:syedaatiqakanwal@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/https://linkedin.com/in/syeda-atiqa-kanwal-838490390"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/https://linkedin.com/in/syeda-atiqa-kanwal-838490390/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=syedaatiqakanwal-sak&style=for-the-badge&color=blueviolet" alt="Profile views"/>
 </p>
 
