@@ -16,9 +16,9 @@ I'm an **AI Engineer from Pakistan** with 2+ years of experience building end-to
 
 - 🏅 **University Gold Medallist** CGPA 3.90/4.0, Top 15%, University of Haripur
 - 🎓 Certified by **Stanford**, **DeepLearning.AI**, **IBM**, and **University of Michigan**
-- 💼 Currently: **Project Manager, AI Development** at Whoopit Digital driving 40% reduction in manual processing via ML automation
-- 🔬 Final Year Project: **Deep Learning model for Colon Cancer Detection** using CNN + data augmentation
-- 🤝 HEC Ehsaas Scholar (2021–2025)
+- 💼 Currently: **Team Lead, AI Development** at Whoopit Digital driving 40% reduction in manual processing via ML automation
+
+
 
 ---
 
